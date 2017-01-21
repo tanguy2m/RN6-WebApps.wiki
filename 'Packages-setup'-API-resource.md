@@ -29,7 +29,7 @@ _Empty_
     }
   }]
   ```
-  `"logo"` attribute is set to `true` only if **one** file `logo.png` is located in the same folder as `app_package.json`.
+  `"logo"` is set to `true` only if **one** file `logo.png` is located in the same folder as `app_package.json`.
 * For non-valid setups:
 
   ```json
