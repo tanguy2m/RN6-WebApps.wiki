@@ -1,5 +1,5 @@
 **API**  
-* Packages
+* [[Packages|API Packages]]
   * Packages setup
 * Applications
   * Applications files
