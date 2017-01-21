@@ -18,7 +18,7 @@ _Empty_
     "appname": "APP",
     "version": "0.x.y",
     "description": "Description of the application",
-    "logo": "/path/to/logo",
+    "logo": true,
     "script": {
       "declared_name": "custom_script.sh",
       "existing": true
