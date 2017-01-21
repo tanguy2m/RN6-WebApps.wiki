@@ -9,15 +9,24 @@ _Empty_
 
 ### Answer
 **200 - Success**
-* If setup file is valid:
+* For valid setup files:
 
   ```json
   [{
     "path" : "/path/to/app_package.json",
-    "value": true,
+    "valid": true,
     "appname": "APP",
     "version": "0.x.y",
-    "description": "Description of the application"
+    "description": "Description of the application",
+    "relatedFile": "/path/to/custom_script"
   }]
   ```
 
+* For not-valid setup files:
+
+  ```json
+  [{
+    "path" : "/path/to/app_package.json",
+    "valid": false
+  }]
+  ```
