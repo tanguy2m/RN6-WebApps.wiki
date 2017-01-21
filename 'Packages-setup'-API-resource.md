@@ -9,7 +9,7 @@ _Empty_
 
 ### Answer
 **200 - Success**
-* For valid setup files:
+* For valid setups:
 
   ```json
   [{
@@ -22,7 +22,7 @@ _Empty_
   }]
   ```
 
-* For not-valid setup files:
+* For not-valid setups:
 
   ```json
   [{
