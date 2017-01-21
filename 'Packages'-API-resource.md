@@ -8,11 +8,12 @@ _None_
 _Empty_
 
 ### Answer
-**Success**
-
-| Code | Payload |
-|:-:|:-:|
-| 200 | `[{ path : "/path/to/package.deb" }]` |
+**Success - 200**
+```json
+[{
+  "path" : "/path/to/package.deb"
+}]
+```
 
 ## POST - Build a package
 ### Request
@@ -23,13 +24,14 @@ _Empty_
 | `method` | `serverSetupFile` | Provision for other methods (setup file in payload, attached deb file...) | Yes |
 
 **Payload**  
-```javascript
+```json
 "/path/to/app_package.json"
 ```
 
 ### Answer
-**Success**
-
-| Code | Payload |
-|:-:|:-:|
-| 200 | `["/path/to/app_0.0.1.deb"]` |
+**Success - 200**
+```json
+[
+  "/path/to/app_0.0.1.deb"
+]
+```
