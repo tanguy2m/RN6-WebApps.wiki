@@ -30,3 +30,17 @@ _Empty_
     "valid": false
   }]
   ```
+
+## POST - Create folder with sample set-up
+### Request
+**Parameters**  
+_None_
+
+**Payload**  
+```json
+"Folder-name"
+```
+
+### Answer
+**200 - Success**  
+_Empty_
