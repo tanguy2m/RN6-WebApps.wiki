@@ -13,16 +13,24 @@ _Empty_
 
   ```json
   [{
-    "path" : "/path/to/app_package.json",
+    "source" : "/path/to/app_package.json",
     "valid": true,
     "appname": "APP",
     "version": "0.x.y",
     "description": "Description of the application",
-    "relatedFile": "/path/to/custom_script"
+    "logo": "/path/to/logo",
+    "script": {
+      "declared_name": "custom_script.sh",
+      "existing": true
+    },
+    "archive": {
+      "declared_name": "appli_releaseN.zip",
+      "existing": true
+    }
   }]
   ```
-
-* For not-valid setups:
+  `"logo"` attribute is added to the output only if **one** file `logo.png` is located in the same folder as `app_package.json`.
+* For non-valid setups:
 
   ```json
   [{
