@@ -1,5 +1,5 @@
 ## URL: `api.php/packages/setup`
-## GET - List package setup files
+## GET - List available package setups
 ### Request
 **Parameters**  
 _None_
