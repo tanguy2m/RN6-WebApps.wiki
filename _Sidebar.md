@@ -1,6 +1,6 @@
 **API**  
 * [[Packages|'Packages'-API-resource]]
-  * [[Packages setup|'Packages-setup'-API-resource]]
+  * [[Setups|'Setups'-API-resource]]
     * Source file
     * [[Logo|'Logo'-API-resource]]
     * Included archive
