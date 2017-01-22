@@ -11,7 +11,7 @@
 _Empty_
 
 ### Answer
-**200 - Success**
+**200 - Success**  
 Payload = image file
 
 ## POST - Upload a new logo
