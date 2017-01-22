@@ -1,10 +1,11 @@
 **API**  
 * [[Packages|'Packages'-API-resource]]
-  * [[Setups|'Setups'-API-resource]]
-    * Source file
-    * [[Logo|'Logo'-API-resource]]
-    * Included archive
-    * Script
+* [[Setups|'Setups'-API-resource]]
+* Setup files
+  * Source file
+  * [[Logo|'Logo'-API-resource]]
+  * Included archive
+  * Script
 * Applications
-  * Applications files
+* Applications files
 * Log
